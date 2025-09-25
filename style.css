@@ -55,7 +55,7 @@ h1 {
 
 #city-input {
     width: 75%;
-    padding: 14px 20px;
+    padding: 14px 75px;
     border: 2px solid #5a4b7d;
     background-color: #291a40; /* Darker input background */
     color: var(--text-color);
